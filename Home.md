@@ -13,4 +13,4 @@
 
 ## Our Guides
 
-* [**Getting started**](getting-started) - Your intro to the programming language
+* [**Getting Started**](Getting-Started-with-Denizen) - Your intro to the programming language
