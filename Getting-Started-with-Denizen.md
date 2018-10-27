@@ -1,0 +1,1 @@
+Denizen is a YAML based "programming language" that works within Minecraft. You can create whole plugins just based on configuration files. This sounds a lot like TypoScript (if you are familiar with that) but it is actually a lot more fun!
